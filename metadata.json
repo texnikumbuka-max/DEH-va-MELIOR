@@ -1,0 +1,6 @@
+{
+  "name": "AgroSuv — Ekinlarni sug'orish",
+  "description": "Texnikum talabalari uchun Ekinlarni sug'orish va dehqonchilik asoslari bo'yicha interaktiv o'quv platformasi, mavzular xaritasi va metodik o'yinlar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
